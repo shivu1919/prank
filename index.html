@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prank</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <center>
+        <h1>We will read your mind</h1>
+        
+        <button onclick="game()">Start</button>
+    </center>
+
+
+
+    <script>
+        function game(){
+
+            let num = Math.floor(Math.random()*100)
+
+            if(num%2!=0){
+                num++;
+            }
+
+            alert("Game has been started")
+
+            alert("Think of a number")
+
+            alert("Add same number of your friend also")
+
+            alert("Add "+num+" from my side")
+
+            alert("Divide by 2 now")
+
+            alert("Return the number of your friend")
+
+            alert((num/2) +" is left now")
+        }
+    </script>
+</body>
+</html>
